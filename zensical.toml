@@ -1,0 +1,35 @@
+[project]
+site_name = "Apuntes DAM - Seseña"
+site_description = "Documentación y unidades didácticas del ciclo DAM"
+docs_dir = "docs"
+site_dir = "site"
+
+[project.theme]
+language = "es"
+features = [
+  "navigation.tabs",
+  "navigation.sections",
+  "navigation.top",
+  "search.suggest",
+  "search.highlight",
+  "content.code.copy"
+]
+
+[[project.nav]]
+Inicio = "index.md"
+
+[[project.nav]]
+"Sistemas Informáticos" = [
+  { Inicio = "sistemas-informaticos/index.md" },
+  { "UT1. Hardware" = "sistemas-informaticos/ut1-hardware.md" }
+]
+
+[[project.nav]]
+"Lenguajes de Marcas" = [
+  { Inicio = "lenguajes-marcas/index.md" }
+]
+
+[[project.nav]]
+"DASP" = [
+  { Inicio = "dasp/index.md" }
+]
