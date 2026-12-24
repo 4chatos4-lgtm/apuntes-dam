@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: pages-zensical
+  cancel-in-progress: true
+
 permissions:
   contents: read
   pages: write
@@ -33,6 +37,7 @@ jobs:
       - name: Subir artefacto de Pages
         uses: actions/upload-pages-artifact@v3
         with:
+          name: zensical-site
           path: site
 
       - name: Desplegar en GitHub Pages
